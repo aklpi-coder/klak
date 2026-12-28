@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KLAK</title>
+<meta name="description" content="KLAK is a multiplayer VR horror game for Meta Quest. Run on your hands, mine ore, and become the monster.">
+<meta property="og:title" content="KLAK">
+<meta property="og:description" content="Run on your hands. Mine for money. Don't get caught. A VR horror game for Meta Quest.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aklpi-coder.github.io/klak/">
+<meta property="og:image" content="https://aklpi-coder.github.io/klak/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#c4001a">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Rubik:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--night:#120304;--blood:#c4001a;--deep:#4a0610;--bone:#f3e4cf;--dim:#c9a9a0;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--night);color:var(--bone);font:17px/1.55 Rubik,"Segoe UI",sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4.6vw,46px)}
+h3{font-size:21px}
+p{margin:0;max-width:62ch}
+img{display:block;width:100%;height:auto}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{background:radial-gradient(circle at 50% 40%,#8f0d1b 0,#4a0610 42%,transparent 74%),repeating-conic-gradient(from 4deg at 50% 40%,#3a060d 0 9deg,#22040a 9deg 18deg);text-align:center;padding:20px 0 64px}
+header img{width:min(560px,86vw,58vh);margin:0 auto}
+header h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+header p{margin:6px auto 26px;font-size:clamp(18px,2.4vw,22px)}
+.get{display:inline-block;background:var(--blood);color:#fff;text-decoration:none;font:400 clamp(24px,4vw,34px)/1 "Bowlby One",Impact,sans-serif;padding:24px 42px;border-radius:16px;box-shadow:0 8px 0 #6d000f}
+.get:hover{background:#e00a28}
+.get:active{transform:translateY(6px);box-shadow:0 2px 0 #6d000f}
+a:focus-visible{outline:4px solid var(--bone);outline-offset:4px}
+.small{color:var(--dim);font-size:15px;margin:26px auto 0!important}
+section{padding:72px 0}
+section>.wrap>p{margin-top:14px}
+.mons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;padding:0;list-style:none}
+.mons li{background:#220509;border-radius:14px;overflow:hidden}
+.mons div{padding:14px 18px 18px}
+.mons p{color:var(--dim)}
+.day{background:var(--deep)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;align-items:start}
+.two p{margin-top:12px}
+.maps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:44px}
+figure{margin:0}
+figure img{border-radius:14px}
+figcaption{padding-top:8px;font-weight:600}
+.how{background:var(--bone);color:#23070b}
+.how ol{margin:30px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px 48px}
+.how li{counter-increment:s;display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;align-items:start}
+.how li::before{content:counter(s);font:400 40px/1 "Bowlby One",Impact,sans-serif;color:var(--blood)}
+.how a:not(.get){color:#8d0013}
+.how .note{margin-top:32px;font-weight:600}
+nav{position:sticky;top:0;z-index:2;background:#120304ee}
+nav .wrap{display:flex;align-items:center;gap:6px 26px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+nav a{color:var(--bone);text-decoration:none;font-weight:600;padding:8px 0}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+nav a:first-child{font:400 24px/1 "Bowlby One",Impact,sans-serif;margin-right:auto}
+nav .go{background:var(--blood);color:#fff;padding:10px 18px;border-radius:10px}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+.big{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:44px;align-items:center}
+.big p{margin-top:14px}
+.shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:44px}
+.tight{padding-top:0;scroll-margin-top:60px}
+.big img{border-radius:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+footer{padding:44px 0 60px;color:var(--dim);font-size:15px}
+footer p+p{margin-top:14px}
+@media(max-width:760px){.big{grid-template-columns:1fr;gap:26px}nav a:not(:first-child):not(.go){display:none}.mons,.maps,.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr;gap:34px}section{padding:52px 0}}
+@media(max-width:460px){.mons,.maps,.shots{grid-template-columns:1fr}.get{padding:22px 28px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a href="#top">KLAK</a><a href="#game">The game</a><a href="#monsters">Monsters</a><a href="#maps">Maps</a><a href="#install">How to install</a><a class="go" href="KLAK.apk" download>Install</a></div></nav>
+<header id="top">
+  <div class="wrap">
+    <h1>KLAK</h1>
+    <img src="logo.webp" alt="KLAK, with a blood-soaked monster climbing over the letters" width="1000" height="904">
+    <p>Run on your hands. Mine for money. Don't get caught.</p>
+    <a class="get" href="KLAK.apk" download>Install KLAK</a>
+    <p class="small">Free, for Meta Quest. Version 0.3.0, 63 MB.<br>Extreme gore. Not for young children.</p>
+  </div>
+</header>
+<section id="game" class="day">
+  <div class="wrap">
+    <div class="big">
+      <img src="monkeys.jpg" alt="Four monkeys with backpacks in the station lobby" width="1280" height="720">
+      <div><h2>You are a monkey in a mining station</h2><p>There is no joystick walking. Slap the floor to run, grab a wall to climb, and get back to the lobby before something gets you.</p><p>Mine ore, feed it to the shop machine, and spend the money on pickaxes, backpacks and levels. Monsters roam the halls, and when the power fails they can smell you.</p></div>
+    </div>
+    <div class="shots">
+      <figure><img src="mine.jpg" alt="Purple ore beside a mine cart track in a dark cave" width="960" height="540" loading="lazy"><figcaption>Mine ore in the dark</figcaption></figure>
+      <figure><img src="shop.jpg" alt="Shop shelves with three sizes of backpack" width="960" height="540" loading="lazy"><figcaption>Spend it at the shop</figcaption></figure>
+      <figure><img src="whack.jpg" alt="An arcade table with monster heads popping out of holes" width="960" height="540" loading="lazy"><figcaption>Dead? Whack a monster</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section id="monsters">
+  <div class="wrap">
+    <h2>Be the monster</h2>
+    <p>In the second mode one player hunts, everyone else hides, and you take turns. Level up to unlock all six.</p>
+    <ul class="mons">
+      <li><img src="gnash.jpg" alt="Gnash" width="628" height="539" loading="lazy"><div><h3>Gnash</h3><p>Goes fast for six seconds. One slash kills.</p></div></li>
+      <li><img src="stilts.jpg" alt="Stilts" width="628" height="539" loading="lazy"><div><h3>Stilts</h3><p>Yanks you across the room.</p></div></li>
+      <li><img src="butcher.jpg" alt="Butcher" width="628" height="539" loading="lazy"><div><h3>Butcher</h3><p>Charges and sends people flying.</p></div></li>
+      <li><img src="shade.jpg" alt="Shade" width="628" height="539" loading="lazy"><div><h3>Shade</h3><p>Invisible for seven seconds.</p></div></li>
+      <li><img src="king.jpg" alt="Old King" width="628" height="539" loading="lazy"><div><h3>Old King</h3><p>Knocks over everyone nearby.</p></div></li>
+      <li><img src="hollow.jpg" alt="The Hollow" width="628" height="539" loading="lazy"><div><h3>The Hollow</h3><p>Slips through thin walls.</p></div></li>
+    </ul>
+  </div>
+</section>
+<section id="maps" class="tight">
+  <div class="wrap">
+    <h2>Vote for the map</h2>
+    <p>Everyone gets ten seconds to vote, then the hunt lasts four minutes.</p>
+    <div class="maps">
+      <figure><img src="backrooms.jpg" alt="Yellow rooms with buzzing lights" width="952" height="480" loading="lazy"><figcaption>Backrooms</figcaption></figure>
+      <figure><img src="slaughterhouse.jpg" alt="White tiled hall with hanging meat" width="952" height="480" loading="lazy"><figcaption>Slaughterhouse</figcaption></figure>
+      <figure><img src="sewers.jpg" alt="Dark brick tunnels with wooden spikes" width="952" height="480" loading="lazy"><figcaption>Sewers</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="day">
+  <div class="wrap two">
+    <div><h2>Play with friends</h2><p>Type the same room code and you are in the same room, up to ten of you. No friends online? KLAK puts you in the open room with the best ping.</p></div>
+    <div><h2>Talk to each other</h2><p>You hear people who are close to you. Whoever is the monster sounds deep. Mute anyone from the leaderboard, or turn voice off in the settings.</p></div>
+  </div>
+</section>
+<section class="how" id="install">
+  <div class="wrap">
+    <h2>How to install it</h2>
+    <ol>
+      <li><div><h3>Press Install on a computer</h3><p>It downloads KLAK.apk.</p></div></li>
+      <li><div><h3>First time only</h3><p>Meta blocks apps from outside its store until developer mode is on. Whoever owns the headset turns it on in the Meta Horizon phone app, in the headset's settings.</p></div></li>
+      <li><div><h3>Put it on the headset</h3><p>Open <a href="https://sidequestvr.com/setup-howto">SideQuest</a> on a computer, plug the headset in, and drag KLAK.apk onto the window.</p></div></li>
+      <li><div><h3>Play</h3><p>In the headset, open your apps, choose Unknown sources and start KLAK. Pick a username and password, and write the password down: nobody can get it back for you.</p></div></li>
+    </ol>
+    <p class="note">KLAK is only for Meta Quest headsets. It does not run on a PC. Updating? Install the new file over the old one. Everyone in a room needs the same version.</p>
+  </div>
+</section>
+<footer><div class="wrap">
+  <p><b>What KLAK keeps:</b> your username, password and progress, stored by Unity's online service. To keep banned players out it also keeps a scrambled code of your headset and internet connection. Voice chat is live and never recorded.</p>
+  <p>KLAK is made by isaac.127227. It is not made or approved by Meta.</p>
+</div></footer>
+</body>
+</html>
