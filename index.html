@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KLAK</title>
-<meta name="description" content="KLAK is a multiplayer VR horror game for Meta Quest. Dig ore in a mine that is not empty, or become what lives there.">
+<meta name="description" content="KLAK is a multiplayer VR horror game for Meta Quest. Dig ore in a mine that is not empty, break into the lab, or become what lives there.">
 <meta property="og:title" content="KLAK">
 <meta property="og:description" content="Run on your hands. Mine for money. Don't get caught. A VR horror game for Meta Quest.">
 <meta property="og:type" content="website">
@@ -63,6 +63,7 @@ html{scroll-behavior:smooth;scroll-padding-top:70px}
 .big{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:44px;align-items:center}
 .big p{margin-top:14px}
 .maps .wide{grid-column:1/-1}
+.maps.duo{grid-template-columns:repeat(2,minmax(0,1fr))}
 .shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:44px}
 .tight{padding-top:0;scroll-margin-top:60px}
 .big img{border-radius:14px}
@@ -71,7 +72,7 @@ footer{padding:44px 0 60px;color:var(--dim);font-size:15px}
 footer p+p{margin-top:14px}
 @media(max-width:1000px){.mons{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.big{grid-template-columns:1fr;gap:26px}nav a:not(:first-child):not(.go){display:none}.mons,.maps,.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr;gap:34px}section{padding:52px 0}}
-@media(max-width:460px){.mons,.maps,.shots{grid-template-columns:1fr}.get{padding:22px 28px}}
+@media(max-width:460px){.mons,.maps,.maps.duo,.shots{grid-template-columns:1fr}.get{padding:22px 28px}}
 </style>
 </head>
 <body>
@@ -82,13 +83,13 @@ footer p+p{margin-top:14px}
     <img src="logo.webp" alt="KLAK in dripping red letters, under a pale monster whose head hangs upside down" width="1000" height="865">
     <p>Run on your hands. Mine for money. Don't get caught.</p>
     <a class="get" href="KLAK.apk" download>Install KLAK</a>
-    <p class="small">Free, for Meta Quest. Version 1.1.0, 99 MB. Play testers only: you need a code to get in.<br>Extreme gore and jumpscares. Not for young children.</p>
+    <p class="small">Free, for Meta Quest. Version 1.2.0, 101 MB. Play testers only: you need a code to get in.<br>Extreme gore and jumpscares. Not for young children.</p>
   </div>
 </header>
 <section id="game" class="day">
   <div class="wrap">
     <div class="big">
-      <img src="players.jpg" alt="Four chubby gremlins with big eyes and head lamps in an old brick hall, in front of the way into the mine" width="1280" height="720">
+      <img src="players.jpg" alt="Four chubby gremlins with big eyes and head lamps in an old brick hall, in front of the timber gate into the mine" width="1280" height="720">
       <div><h2>You are a gremlin with a pickaxe</h2><p>You have no legs and there is no joystick walking. Push off the floor and the walls with your hands to run and jump. You cannot hang on to anything, so keep moving.</p><p>Dig ore, drop it into the shop machine, and spend the money on pickaxes, backpacks and levels. Something else is down there. It hears you digging, it sees your head lamp, and it would rather follow you in the dark than run at you.</p></div>
     </div>
     <div class="shots">
@@ -98,17 +99,38 @@ footer p+p{margin-top:14px}
     </div>
   </div>
 </section>
+<section id="below">
+  <div class="wrap">
+    <h2>Keep going and the mine changes</h2>
+    <p>Dig far enough in and you find a laboratory. Hunt for three keycards, open the vault and take what is inside, if The Hollow does not hear you first. Further on there is a corn field with stars over it, deep under the ground. Li Sinan walks there at night, and it is always night. Stand still in the corn, turn your lamp off, and he may walk past.</p>
+    <div class="maps duo">
+      <figure><img src="lab.jpg" alt="Tall green glass tanks with things floating in them, on a checkered laboratory floor" width="952" height="480" loading="lazy"><figcaption>The lab. One tank is broken</figcaption></figure>
+      <figure><img src="field.jpg" alt="Li Sinan, a huge bony man in a wide hat, standing over a scarecrow between two corn fields at night" width="952" height="480" loading="lazy"><figcaption>The field. That is not the scarecrow</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section id="doors" class="day">
+  <div class="wrap">
+    <h2>Pick a door</h2>
+    <p>Everyone meets in the lobby, where no monster can follow. Every way out leads to a different game.</p>
+    <div class="shots">
+      <figure><img src="door-mine.jpg" alt="Rails running through a timber mine gate with a winding wheel on top" width="960" height="540" loading="lazy"><figcaption>The mine: dig, sell, survive</figcaption></figure>
+      <figure><img src="door-monster.jpg" alt="A doorway that is a giant red mouth with teeth and yellow eyes, with a blood trail going in" width="960" height="540" loading="lazy"><figcaption>Be the monster: walk into the mouth</figcaption></figure>
+      <figure><img src="door-sandbox.jpg" alt="A doorway in rainbow neon with toy blocks and a heap of sand beside it" width="960" height="540" loading="lazy"><figcaption>Sandbox: every monster, no rules</figcaption></figure>
+    </div>
+  </div>
+</section>
 <section id="wardrobe">
   <div class="wrap">
     <h2>Dress up before you die</h2>
-    <p>Spend your ore money at the wardrobe in the lobby. There are 44 hats, faces, backs and skins to collect, and everyone in the room sees what you have on.</p>
-    <div class="maps"><figure class="wide"><img src="wear.jpg" alt="Seven gremlins in the lobby wearing a crown, a Santa hat, a gas mask with angel wings, a pumpkin, a halo with bat wings, a cowboy hat and a Viking helmet, with gold, striped, skeleton, galaxy and camo skins" width="1400" height="640" loading="lazy"></figure></div>
+    <p>Follow the red carpet in the lobby to the cosmetics room. Try on 44 hats, faces, backs and skins in front of a big mirror, and buy the ones you like with your ore money. Everyone in the room sees what you have on.</p>
+    <div class="maps"><figure class="wide"><img src="wear.jpg" alt="Seven gremlins in the lobby wearing a crown, a Santa hat, a gas mask with angel wings, a pumpkin, a halo with bat wings, a cowboy hat and a Viking helmet, with gold, striped, skeleton, galaxy and camo skins" width="1400" height="640" loading="lazy"></figure><figure class="wide"><img src="mirror.jpg" alt="Your own hands in front of a gold mirror with light bulbs round it, with you in a wizard hat and a friend in a galaxy skin looking back" width="1400" height="640" loading="lazy"></figure></div>
   </div>
 </section>
 <section id="monsters" class="tight">
   <div class="wrap">
     <h2>Be the monster</h2>
-    <p>In the second mode one of you hunts, everyone else hides, and you take turns. You kill with your own hands, and there are 28 ways to do it: swipe, stab, stretch someone until they rip in two, pull out their heart, smear them along a wall, or beat them with an arm you just tore off. Level up at the shop to unlock all four.</p>
+    <p>In the second mode one of you hunts, everyone else hides, and you take turns. You kill with your own hands, and there are 28 ways to do it: swipe, stab, stretch someone until they rip in two and everything inside falls out, pull out their heart, smear them along a wall, or beat them with an arm you just tore off. Level up at the shop to unlock all four.</p>
     <ul class="mons">
       <li><img src="hanghead.jpg" alt="Hanghead, pale and bony, its long neck folded over so its face hangs upside down" width="628" height="539" loading="lazy"><div><h3>Hanghead</h3><p>Its neck shoots out and drags you to it. This one also lives in the mine.</p></div></li>
       <li><img src="hollow.jpg" alt="The Hollow, an empty skin with black holes for eyes and an open, empty chest" width="628" height="539" loading="lazy"><div><h3>The Hollow</h3><p>Listens at walls, reaches through them, and slips through the thin ones.</p></div></li>
