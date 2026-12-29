@@ -36,7 +36,7 @@ a:focus-visible{outline:4px solid var(--bone);outline-offset:4px}
 .small{color:var(--dim);font-size:15px;margin:26px auto 0!important}
 section{padding:72px 0}
 section>.wrap>p{margin-top:14px}
-.mons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;padding:0;list-style:none}
+.mons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px;padding:0;list-style:none}
 .mons li{background:#220509;border-radius:14px;overflow:hidden}
 .mons div{padding:14px 18px 18px}
 .mons p{color:var(--dim)}
@@ -69,6 +69,7 @@ html{scroll-behavior:smooth;scroll-padding-top:70px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 footer{padding:44px 0 60px;color:var(--dim);font-size:15px}
 footer p+p{margin-top:14px}
+@media(max-width:1000px){.mons{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.big{grid-template-columns:1fr;gap:26px}nav a:not(:first-child):not(.go){display:none}.mons,.maps,.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr;gap:34px}section{padding:52px 0}}
 @media(max-width:460px){.mons,.maps,.shots{grid-template-columns:1fr}.get{padding:22px 28px}}
 </style>
@@ -81,7 +82,7 @@ footer p+p{margin-top:14px}
     <img src="logo.webp" alt="KLAK, with a blood-soaked monster climbing over the letters" width="1000" height="904">
     <p>Run on your hands. Mine for money. Don't get caught.</p>
     <a class="get" href="KLAK.apk" download>Install KLAK</a>
-    <p class="small">Free, for Meta Quest. Version 0.9.1, 98 MB. Play testers only: you need a code to get in.<br>Extreme gore and jumpscares. Not for young children.</p>
+    <p class="small">Free, for Meta Quest. Version 0.10.0, 103 MB. Play testers only: you need a code to get in.<br>Extreme gore and jumpscares. Not for young children.</p>
   </div>
 </header>
 <section id="game" class="day">
@@ -100,12 +101,14 @@ footer p+p{margin-top:14px}
 <section id="monsters">
   <div class="wrap">
     <h2>Be the monster</h2>
-    <p>In the second mode one player hunts, everyone else hides, and you take turns. There are 37 ways to kill, all done with your own hands: punch, grab, twist, tear off a tail, or slam someone into a wall of spikes. Level up to unlock all six.</p>
+    <p>In the second mode one player hunts, everyone else hides, and you take turns. There are 38 ways to kill, all done with your own hands: punch, grab, twist, tear off a tail, or slam someone into a wall of spikes. Level up to unlock all eight.</p>
     <ul class="mons">
       <li><img src="gnash.jpg" alt="Gnash" width="628" height="539" loading="lazy"><div><h3>Gnash</h3><p>Goes fast for six seconds. One slash kills.</p></div></li>
       <li><img src="stilts.jpg" alt="Stilts" width="628" height="539" loading="lazy"><div><h3>Stilts</h3><p>Yanks you across the room.</p></div></li>
       <li><img src="butcher.jpg" alt="Butcher" width="628" height="539" loading="lazy"><div><h3>Butcher</h3><p>Charges and sends people flying.</p></div></li>
+      <li><img src="murmur.jpg" alt="Murmur, pale blue and eyeless, with a huge forehead and a star of red feelers for a nose" width="628" height="539" loading="lazy"><div><h3>Murmur</h3><p>Blind, but it hears every voice. Its click shows where everyone is.</p></div></li>
       <li><img src="shade.jpg" alt="Shade" width="628" height="539" loading="lazy"><div><h3>Shade</h3><p>Invisible for seven seconds.</p></div></li>
+      <li><img src="sinan.jpg" alt="Li Sinan, a starved man in a straw hat with a sack of bones on his back" width="628" height="539" loading="lazy"><div><h3>Li Sinan</h3><p>Throws bones from his sack. The closer his whistle sounds, the further away he is.</p></div></li>
       <li><img src="king.jpg" alt="Old King" width="628" height="539" loading="lazy"><div><h3>Old King</h3><p>Knocks over everyone nearby.</p></div></li>
       <li><img src="hollow.jpg" alt="The Hollow" width="628" height="539" loading="lazy"><div><h3>The Hollow</h3><p>Listens at walls, reaches through them and pulls you out.</p></div></li>
     </ul>
@@ -114,7 +117,7 @@ footer p+p{margin-top:14px}
 <section id="maps" class="tight">
   <div class="wrap">
     <h2>Vote for the game and the map</h2>
-    <p>Everyone gets ten seconds to vote, then the hunt lasts four minutes. In <b>One monster</b> one hunts and the rest hide. In <b>Shapeshifter</b> one of you only looks like a monkey, and nobody knows who. In <b>The giant</b> the monster fills the whole tunnel, and only the crawlways are too small for it.</p>
+    <p>The maps are huge now, about 150 metres across. Everyone gets ten seconds to vote, then the hunt lasts four minutes. In <b>One monster</b> one hunts and the rest hide. In <b>Shapeshifter</b> one of you only looks like a monkey, and nobody knows who. In <b>The giant</b> the monster fills the whole tunnel, and only the crawlways are too small for it.</p>
     <div class="maps">
       <figure><img src="backrooms.jpg" alt="Yellow rooms with buzzing lights" width="952" height="480" loading="lazy"><figcaption>Backrooms</figcaption></figure>
       <figure><img src="slaughterhouse.jpg" alt="White tiled hall with hanging meat" width="952" height="480" loading="lazy"><figcaption>Slaughterhouse</figcaption></figure>
@@ -126,7 +129,7 @@ footer p+p{margin-top:14px}
 <section class="day">
   <div class="wrap two">
     <div><h2>Play with friends</h2><p>Type the same room code and you are in the same room, up to ten of you. No friends online? KLAK puts you in the open room with the best ping, or open the sandbox and be any monster on your own.</p></div>
-    <div><h2>Talk to each other</h2><p>You hear people who are close to you. Whoever is the monster sounds deep. Mute anyone from the leaderboard, or turn voice off in the settings.</p></div>
+    <div><h2>Talk to each other</h2><p>You hear people who are close to you, and Murmur hears everyone. Whoever is the monster sounds deep. Mute anyone from the leaderboard, or turn voice off in the settings.</p></div>
   </div>
 </section>
 <section class="how" id="install">
