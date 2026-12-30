@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KLAK</title>
-<meta name="description" content="KLAK is a multiplayer VR horror game for Meta Quest. Dig ore in a mine that is not empty, break into the lab, or become what lives there.">
+<meta name="description" content="KLAK is a multiplayer VR horror game for Meta Quest. Dig ore in a mine that is not empty, break into the lab, walk through a wall into the backrooms, or become what lives there.">
 <meta property="og:title" content="KLAK">
 <meta property="og:description" content="Run on your hands. Mine for money. Don't get caught. A VR horror game for Meta Quest.">
 <meta property="og:type" content="website">
@@ -36,7 +36,7 @@ a:focus-visible{outline:4px solid var(--bone);outline-offset:4px}
 .small{color:var(--dim);font-size:15px;margin:26px auto 0!important;max-width:76ch!important;text-wrap:balance}
 section{padding:72px 0}
 section>.wrap>p{margin-top:14px}
-.mons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px;padding:0;list-style:none}
+.mons{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:34px;padding:0;list-style:none}
 .mons li{background:#220509;border-radius:14px;overflow:hidden}
 .mons div{padding:14px 18px 18px}
 .mons p{color:var(--dim);margin-top:6px}
@@ -70,20 +70,20 @@ html{scroll-behavior:smooth;scroll-padding-top:70px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 footer{padding:44px 0 60px;color:var(--dim);font-size:15px}
 footer p+p{margin-top:14px}
-@media(max-width:1000px){.mons{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.big{grid-template-columns:1fr;gap:26px}nav a:not(:first-child):not(.go){display:none}.mons,.maps,.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr;gap:34px}section{padding:52px 0}}
-@media(max-width:460px){.mons,.maps,.maps.duo,.shots{grid-template-columns:1fr}.get{padding:22px 28px}}
+@media(max-width:1000px){.mons{grid-template-columns:repeat(6,minmax(0,1fr))}.mons li{grid-column:span 2}.mons li:nth-child(n+4){grid-column:span 3}}
+@media(max-width:760px){.big{grid-template-columns:1fr;gap:26px}nav a:not(:first-child):not(.go){display:none}.maps,.shots{grid-template-columns:repeat(2,minmax(0,1fr))}.mons li,.mons li:nth-child(n+4){grid-column:span 3}.mons li:last-child{grid-column:1/-1}.two{grid-template-columns:1fr;gap:34px}section{padding:52px 0}}
+@media(max-width:460px){.maps,.maps.duo,.shots{grid-template-columns:1fr}.mons li,.mons li:nth-child(n+4){grid-column:1/-1}.get{padding:22px 28px}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a href="#top">KLAK</a><a href="#game">The game</a><a href="#monsters">Monsters</a><a href="#maps">Maps</a><a href="#install">How to install</a><a class="go" href="KLAK.apk" download>Install</a></div></nav>
+<nav><div class="wrap"><a href="#top">KLAK</a><a href="#game">The game</a><a href="#backrooms">The backrooms</a><a href="#monsters">Monsters</a><a href="#maps">Maps</a><a href="#install">How to install</a><a class="go" href="KLAK.apk" download>Install</a></div></nav>
 <header id="top">
   <div class="wrap">
     <h1>KLAK</h1>
     <img src="logo.webp" alt="KLAK in dripping red letters, under a pale monster whose head hangs upside down" width="1000" height="865">
     <p>Run on your hands. Mine for money. Don't get caught.</p>
     <a class="get" href="KLAK.apk" download>Install KLAK</a>
-    <p class="small">Free, for Meta Quest. Version 1.2.2, 101 MB. Play testers only: you need a code to get in.<br>Extreme gore and jumpscares. Not for young children.</p>
+    <p class="small">Free, for Meta Quest. Version 1.3.0, 100 MB. Play testers only: you need a code to get in.<br>Extreme gore and jumpscares. Not for young children.</p>
   </div>
 </header>
 <section id="game" class="day">
@@ -99,20 +99,32 @@ footer p+p{margin-top:14px}
     </div>
   </div>
 </section>
-<section id="below">
+<section id="backrooms">
   <div class="wrap">
-    <h2>Keep going and the mine changes</h2>
-    <p>Dig far enough in and you find a laboratory. Hunt for three keycards, open the vault and take what is inside, if The Hollow does not hear you first. Further on there is a corn field with stars over it, deep under the ground. Li Sinan walks there at night, and it is always night. Stand still in the corn, turn your lamp off, and he may walk past.</p>
+    <h2>Walk through the wall</h2>
+    <p>Somebody taped the shape of a door onto the lobby wall. There is no door. Walk into it anyway, and you are in the backrooms: 576 rooms of yellow wallpaper, wet carpet and humming lamps, with pools nobody swims in, offices nobody works in and a birthday party nobody came to.</p>
+    <p>Cases of money are lying about in there. So is something with the same pattern as the walls. When the lamps flicker it is close, and blue tape is the only way out.</p>
     <div class="maps duo">
-      <figure><img src="lab.jpg" alt="Tall green glass tanks with things floating in them, on a checkered laboratory floor" width="952" height="480" loading="lazy"><figcaption>The lab. One tank is broken</figcaption></figure>
-      <figure><img src="field.jpg" alt="Li Sinan, a huge bony man in a wide hat, standing over a scarecrow between two corn fields at night" width="952" height="480" loading="lazy"><figcaption>The field. That is not the scarecrow</figcaption></figure>
+      <figure class="wide"><img src="backrooms.jpg" alt="A blue gremlin running out of a yellow room with a tall monster made of wallpaper right behind it, and a door drawn in blue tape on the wall" width="1400" height="640" loading="lazy"><figcaption>The Peeler has been in the wall the whole time</figcaption></figure>
+      <figure><img src="tape.jpg" alt="Two gremlins in front of a brick wall with the outline of a door in blue tape on it" width="960" height="540" loading="lazy"><figcaption>The way in. It is only tape</figcaption></figure>
+      <figure><img src="party.jpg" alt="A table with a cake, party hats and balloons in the middle of an empty yellow room" width="960" height="540" loading="lazy"><figcaption>Do not eat the cake</figcaption></figure>
     </div>
   </div>
 </section>
-<section id="doors" class="day">
+<section id="below" class="day">
+  <div class="wrap">
+    <h2>Keep going and the mine changes</h2>
+    <p>Dig far enough in and you find a laboratory. Hunt for three keycards, open the vault and take what is inside, if The Hollow does not hear you first. Another tunnel comes out under a night sky, deep under the ground: corn fields, a barn, a pond, a graveyard, and a farmhouse with the lamps still on. Li Sinan walks there. Stand still in the corn, turn your lamp off, and he may walk past.</p>
+    <div class="maps duo">
+      <figure><img src="lab.jpg" alt="Tall green glass tanks with things floating in them, on a checkered laboratory floor" width="952" height="480" loading="lazy"><figcaption>The lab. One tank is broken</figcaption></figure>
+      <figure><img src="field.jpg" alt="Li Sinan, a huge bony man in a hat, standing behind a scarecrow with bones round its foot, in a corn field at night" width="952" height="480" loading="lazy"><figcaption>The field. That is not the scarecrow</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section id="doors">
   <div class="wrap">
     <h2>Pick a door</h2>
-    <p>Everyone meets in the lobby, where no monster can follow. Every way out leads to a different game.</p>
+    <p>Everyone meets in the lobby, where no monster can follow. Every way out leads to a different game. The fourth one is not really a door.</p>
     <div class="shots">
       <figure><img src="door-mine.jpg" alt="Rails running through a timber mine gate with a winding wheel on top" width="960" height="540" loading="lazy"><figcaption>The mine: dig, sell, survive</figcaption></figure>
       <figure><img src="door-monster.jpg" alt="A doorway that is a giant red mouth with teeth and yellow eyes, with a blood trail going in" width="960" height="540" loading="lazy"><figcaption>Be the monster: walk into the mouth</figcaption></figure>
@@ -120,22 +132,23 @@ footer p+p{margin-top:14px}
     </div>
   </div>
 </section>
-<section id="wardrobe">
+<section id="wardrobe" class="day">
   <div class="wrap">
     <h2>Dress up before you die</h2>
     <p>Follow the red carpet in the lobby to the cosmetics room. Try on 44 hats, faces, backs and skins in front of a big mirror, and buy the ones you like with your ore money. Everyone in the room sees what you have on.</p>
     <div class="maps"><figure class="wide"><img src="wear.jpg" alt="Seven gremlins in the lobby wearing a crown, a Santa hat, a gas mask with angel wings, a pumpkin, a halo with bat wings, a cowboy hat and a Viking helmet, with gold, striped, skeleton, galaxy and camo skins" width="1400" height="640" loading="lazy"></figure><figure class="wide"><img src="mirror.jpg" alt="Your own hands in front of a gold mirror with light bulbs round it, with you in a wizard hat and a friend in a galaxy skin looking back" width="1400" height="640" loading="lazy"></figure></div>
   </div>
 </section>
-<section id="monsters" class="tight">
+<section id="monsters">
   <div class="wrap">
     <h2>Be the monster</h2>
-    <p>In the second mode one of you hunts, everyone else hides, and you take turns. You kill with your own hands, and there are 28 ways to do it: swipe, stab, stretch someone until they rip in two and everything inside falls out, pull out their heart, smear them along a wall, or beat them with an arm you just tore off. Level up at the shop to unlock all four.</p>
+    <p>In the second mode one of you hunts, everyone else hides, and you take turns. You kill with your own hands, and there are 28 ways to do it: swipe, stab, stretch someone until they rip in two and everything inside falls out, pull out their heart, smear them along a wall, or beat them with an arm you just tore off. Level up at the shop to unlock all five.</p>
     <ul class="mons">
       <li><img src="hanghead.jpg" alt="Hanghead, pale and bony, its long neck folded over so its face hangs upside down" width="628" height="539" loading="lazy"><div><h3>Hanghead</h3><p>Its neck shoots out and drags you to it. This one also lives in the mine.</p></div></li>
       <li><img src="hollow.jpg" alt="The Hollow, an empty skin with black holes for eyes and an open, empty chest" width="628" height="539" loading="lazy"><div><h3>The Hollow</h3><p>Listens at walls, reaches through them, and slips through the thin ones.</p></div></li>
       <li><img src="sinan.jpg" alt="Li Sinan, a starved man in a wide hat and a torn poncho with a sack of bones on his back" width="628" height="539" loading="lazy"><div><h3>Li Sinan</h3><p>Grows, runs and throws bones. When his whistle sounds far away, he is close. Unless he is lying.</p></div></li>
       <li><img src="murmur.jpg" alt="Murmur, with no eyes and a head made of folded red ears round a small mouth" width="628" height="539" loading="lazy"><div><h3>Murmur</h3><p>Blind, but it hears every voice. Its click makes everyone near glow, right through the walls.</p></div></li>
+      <li><img src="peeler.jpg" alt="The Peeler, a tall flat body made of yellow wallpaper with torn strips hanging off it, its face split open and full of teeth" width="628" height="539" loading="lazy"><div><h3>The Peeler</h3><p>Made of the wall you are leaning on. For seven seconds at a time nobody can see it.</p></div></li>
     </ul>
   </div>
 </section>
@@ -144,7 +157,7 @@ footer p+p{margin-top:14px}
     <h2>Vote for the game and the map</h2>
     <p>Everyone gets ten seconds to vote, then the hunt lasts four minutes. In <b>One monster</b> one hunts and the rest hide. In <b>Shapeshifter</b> one of you only looks like a gremlin, and nobody knows who. In <b>Giant</b> the monster is over five metres tall, and only the cracks in the rock are too small for it.</p>
     <div class="maps">
-      <figure><img src="yellow.jpg" alt="Empty yellow rooms that go on and on" width="952" height="480" loading="lazy"><figcaption>The Yellow Rooms</figcaption></figure>
+      <figure><img src="yellow.jpg" alt="Empty rooms with yellow patterned wallpaper that go on and on" width="952" height="480" loading="lazy"><figcaption>The Yellow Rooms</figcaption></figure>
       <figure><img src="ward.jpg" alt="A long hospital corridor with a checkered floor and peeling walls" width="952" height="480" loading="lazy"><figcaption>The Ward</figcaption></figure>
       <figure><img src="works.jpg" alt="A steel catwalk over a dark foundry with glowing furnaces" width="952" height="480" loading="lazy"><figcaption>The Works</figcaption></figure>
       <figure class="wide"><img src="giant.jpg" alt="Two gremlins running from a giant pale monster in a cave lit by purple and blue crystals" width="1400" height="793" loading="lazy"><figcaption>The Deep, home of the giant</figcaption></figure>
@@ -153,8 +166,8 @@ footer p+p{margin-top:14px}
 </section>
 <section class="day">
   <div class="wrap two">
-    <div><h2>Play with friends</h2><p>Type the same room code and you are in the same room, up to ten of you. No friends online? KLAK puts you in the open room with the best ping, or open the sandbox and be any monster on your own.</p></div>
-    <div><h2>Talk to each other</h2><p>You hear people who are close to you, and Murmur hears everyone. Whoever is the monster sounds deep. Mute anyone from the leaderboard, or turn voice off in the settings.</p></div>
+    <div><h2>Play with friends</h2><p>Type the same room code and you are in the same room, up to ten of you. Add someone from the board in the lobby and they go on your friends list, which shows the room they are in and lets you join them. No friends online? KLAK puts you in the open room with the best ping, or open the sandbox and be any monster on your own.</p></div>
+    <div><h2>Talk to each other</h2><p>You hear people who are close to you, and Murmur hears everyone. Whoever is the monster sounds deep. Next to the computer is a list of who is in the room: mute, block or report anyone there, or turn voice off in the settings.</p></div>
   </div>
 </section>
 <section class="how" id="install">
@@ -172,7 +185,7 @@ footer p+p{margin-top:14px}
   </div>
 </section>
 <footer><div class="wrap">
-  <p><b>What KLAK keeps:</b> your username, password and progress, stored by Unity's online service. To keep banned players out it also keeps a scrambled code of your headset and internet connection. Voice chat is live and never recorded.</p>
+  <p><b>What KLAK keeps:</b> your username, password, progress and friends list, stored by Unity's online service. While you play it also keeps which room you are in, locked so that only your friends can read it. To keep banned players out it also keeps a scrambled code of your headset and internet connection. Voice chat is live and never recorded.</p>
   <p>KLAK is made by isaac.127227. It is not made or approved by Meta.</p>
 </div></footer>
 </body>
